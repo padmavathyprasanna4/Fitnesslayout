@@ -1,0 +1,199 @@
+*{
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #151419
+}
+
+.hero {
+  background: url('Fitness_images/nutritionimages/nutrition1.png') no-repeat center center;
+  background-size: cover;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  color: #fff;
+}
+
+.btn.btn-orange {
+  background-color: #ff5e00;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+.highlight {
+  color: #ff5e00;
+}
+
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.feature-icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.section-divider {
+  text-align: center;
+  padding: 40px 0 10px;
+}
+
+.highlight {
+  color: #ff5e00;
+}
+
+.navbar-nav .nav-link.active {
+  color: #FFA02D !important;
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+}
+
+.section-title {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.shake-card {
+  margin-bottom: 20px;
+}
+
+.apply-btn {
+  margin-top: 20px;
+}
+
+.btn-orange{
+  background-color: #e65100;
+}
+
+.section-title {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.shake-card {
+  margin-bottom: 20px;
+}
+
+.apply-btn {
+  margin-top: 20px;
+}
+ .line-dot-line {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      /* space between elements */
+    }
+
+    .line {
+      height: 1px;
+      width: 250px;
+      background-color: #6f6b67;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      background-color: #686868;
+      border-radius: 50%;
+    }
+     .modal-content {
+      background-color: #2f2f2f;
+      color: white;
+    }
+    .modal-header {
+      border-bottom: 1px solid #ddd;
+    }
+    .modal-body {
+      padding: 20px;
+    }
+    .modal-footer {
+      border-top: 1px solid #ddd;
+      padding: 10px;
+    }
+    .btn-custom {
+      background-color: #f76c6c;
+      color: white;
+    }
+
+    .modal-content {
+      background-color: #3a3a3a;
+      color: white;
+      border-radius: 10px;
+    }
+
+    .form-control,
+    .form-select {
+      background-color: #0d0d0d;
+      border: none;
+      color: white;
+    }
+
+    .form-control::placeholder {
+      color: #aaa;
+    }
+
+    .form-check-label {
+      margin-right: 20px;
+    }
+
+    .modal-header .btn-close {
+      filter: invert(1);
+    }
+  
+
+    .carousel-frame {
+      border: 20px solid #aaa;
+      padding: 2px;
+      display: block;
+    }
+
+  
+
+    /* Remove Bootstrap default chevron */
+    .accordion-button::after {
+      display: none;
+    }
+
+    .accordion-body {
+      opacity: 0;
+      background-color: #050505;
+      color: #ffffff;
+      transition: opacity 0.3s ease;
+    }
+
+    .accordion-collapse.show .accordion-body {
+      opacity: 1;
+    }
+
+    .btn-apply {
+      background-color: #ff6b1f;
+      color: rgb(67, 15, 15);
+      border: none;
+      padding: 8px 20px;
+      margin-top: 10px;
+    }
+
+    .btn-apply:hover {
+      background-color: #ff8c42;
+    }
+   

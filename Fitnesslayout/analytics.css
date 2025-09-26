@@ -1,0 +1,36 @@
+ body {
+      background-color: #1E1E1E;
+      color: #FFF;
+      font-family: Arial, sans-serif;
+
+    }
+
+    .section-box {
+      background-color: #2C2C2C;
+      border-radius: 1px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .metrics-box {
+      background-color: #FF6F1A;
+      color: white;
+      border-radius: 10px;
+      padding: 1px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .trending-img {
+      width: 100%;
+      border-radius: 10px;
+      border: 2px solid #ccc;
+      margin-bottom: 10px;
+    }
+
+    .right-image {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+ 
+    }
